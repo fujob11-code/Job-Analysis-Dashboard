@@ -1,5 +1,6 @@
 # 📊 Data Jobs Salary Dashboard
-![](Salary_Dashboard_Project\Assets\dashboard_gif.gif)  
+<img width="800" height="290" alt="dashboard_gif" src="https://github.com/user-attachments/assets/f8dfa1e7-aaa5-4ee9-926c-3d14746aff9a" />
+
 
 An interactive data analytics project exploring salary trends, job demand, remote work opportunities, and skill requirements across data-related careers in the United States.
 
@@ -49,7 +50,8 @@ The dataset contains job posting information including:
 ## Salary Analysis
 ## 📊Data Related Job Salaries - Bar chart 
 
-![](Salary_Dashboard_Project\Assets\job_title_gif.gif)
+<img width="604" height="528" alt="job_title_gif" src="https://github.com/user-attachments/assets/12272574-585e-4d3f-ad13-c5ebcf096a71" />
+
 
 * Median hourly salary
 * Average yearly salary
@@ -58,7 +60,8 @@ The dataset contains job posting information including:
 ## Geographic Insights
 ## 🗺️ Country Median Salaries - Map Chart
 
-![](Salary_Dashboard_Project\Assets\country_chart_gif.gif)
+<img width="506" height="532" alt="country_chart_gif" src="https://github.com/user-attachments/assets/6e39c433-934b-4acf-adf7-6184c595c776" />
+
 
 * World job distribution map
 * Country-level opportunity analysis
@@ -85,11 +88,13 @@ IF(
 
 ## 🍽️ Background Table
 
-![](Salary_Dashboard_Project\Assets\bg_table.png)
+<img width="342" height="275" alt="bg_table" src="https://github.com/user-attachments/assets/9862e872-d240-4940-9532-ea032cb5dae0" />
+
 
 ## 📉 Dashboard Implementation
 
-![](Salary_Dashboard_Project\Assets\job_title_shot.png)
+<img width="608" height="519" alt="job_title_shot" src="https://github.com/user-attachments/assets/2b1c22a1-8b42-43d7-a412-ed2ef67e314d" />
+
 
 ## Job Schedule Type Count
 
@@ -101,7 +106,8 @@ IF(
 
 ## 📉 Dashboard Implementation:
 
-![](Salary_Dashboard_Project\Assets\job_type_shot.png)
+<img width="621" height="536" alt="job_type_shot" src="https://github.com/user-attachments/assets/35ccaddd-76d2-4131-99f7-15d2b40f3025" />
+
 
 
 # ❎ Data Validation
@@ -111,7 +117,8 @@ IF(
 - 🚫 Incorrect or inconsistent entries are prevented
 - 👥 Overall usability of the dashboard is enhanced
 
-![](Salary_Dashboard_Project\Assets\data_validation_gif.gif)
+<img width="402" height="212" alt="data_validation_gif" src="https://github.com/user-attachments/assets/1121eaec-a246-436e-9b81-3070a6019033" />
+
 
 
 
